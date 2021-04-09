@@ -89,8 +89,8 @@ prec_amount | Precipitation Rate | | 0 | None
  | | | | 7 | 30-50mm/hr
  | | | | 8 | 50-75mm/hr
  | | | | 9 | Over 75mm/hr
-temp2m | 2m Temperature | | [int] | 2m temperature in Censius
-rh2m | 2m Relative Humidity | | [int]% | 2m Relative Humidity
+temp2m | 2m Temperature | | - | 2m temperature in Censius
+rh2m | 2m Relative Humidity | | - | 2m Relative Humidity
 wind10m_direction | 10m Wind Direction | | N, NE, E, SE, S, SW, W, NW | Classical compass winds
 wind10m_speed | 10m Wind Speed | | 1 | Below 0.3m/s (calm)
  | | | | 2 | 0.3-3.4m/s (light)
@@ -136,9 +136,9 @@ lifted_index | Lifted Index | | -10 | Below -7
  | | | | 6 | 4 to 8
  | | | | 10 | 8 to 11
  | | | | 15 | Over 11
-temp2m_max | 2m Max Temperature | | [int] | 2m max temperature in Censius
-temp2m_min | 2m Min Temperature | | [int] | 2m min temperature in Censius
-rh2m | 2m Relative Humidity | | [int]% | 2m Relative Humidity
+temp2m_max | 2m Max Temperature | | - | 2m max temperature in Censius
+temp2m_min | 2m Min Temperature | | - | 2m min temperature in Censius
+rh2m | 2m Relative Humidity | | - | 2m Relative Humidity
 wind10m_direction | 10m Wind Direction | | N, NE, E, SE, S, SW, W, NW | Classical compass winds
 wind10m_speed | 10m Wind Speed | | 1 | Below 0.3m/s (calm)
  | | | | 2 | 0.3-3.4m/s (light)
@@ -240,7 +240,7 @@ wind10m_speed | 10m Wind Speed | 1 | Below 0.3m/s (calm)
  |  |  | 8 | Over 32.6m/s (hurricane)
 prec_type | Precipitation Type | snow, rain, none |
 
-About the "Altitude Correction" function: You may consider to set this function if the location of interest is much (over 1000 meters) higher than its surrounding area. _7Timer!_ will give the forecast at 2km or 7km above the surface of the grid. The Altitude Correction can be set to 2km or 7km.
+About the "Altitude Correction" function: You may consider setting this function if the location of interest is much (over 1000 meters) higher than its surrounding area. _7Timer!_ will give the forecast at 2km or 7km above the surface of the grid. The Altitude Correction can be set to 2km or 7km.
 
 #### METEO
 
@@ -328,16 +328,16 @@ snow_depth | Snow Depth | 0 | None
 
 # Usage
 
-This service is provided as-is. Feel free to use it as you like. There is no need to ask me for permission if you want to put the forecast graph on your website or use the data for your software (free or paid). I will certainly appreciate a note if you like it, or any suggestions or comments. Note that development has long ceased because I have lost the luxury of being relatively free, but I try to keep it running as long and stable as I can.
+This service is provided as-is. Feel free to use it as you like. There is no need to ask me for permission if you want to put the forecast graph on your website or use the data for your software (free or paid). I would certainly appreciate a note if you like it, or if you have any suggestions or comments. Note that development has long ceased because I have lost the luxury of having abundant free time (lives...), but I try to keep it running as long and stable as I can.
 
 # Acknowledgement
 
 Without the help of these generous people, _7Timer!_ would not be possible:
 
-* [Dr. Chenzhou Cui](http://www.lamost.org/~cb/), administrator of the [Cosmostation service](http://cosmostation.lamost.org) of the National Astronomical Observatories of China. _7Timer!_ was hosted on a Cosmostation server from 2005 to 2010.
+* [Chenzhou Cui](http://www.lamost.org/~cb/), administrator of the [Cosmostation service](http://cosmostation.lamost.org) of the National Astronomical Observatories of China. _7Timer!_ was hosted on a Cosmostation server from 2005 to 2010.
 * [Dimitrios Kechagias](https://astro.ecuadors.net/), the author of [Xasteria](https://astro.ecuadors.net/xasteria/). _7Timer!_ has been hosted on servers he provided since 2018. Please support his work if you can -- Xasteria is a great app!
-* Dr. Johnson Lau, who wrote an automatic data handling pipeline for _7Timer!_ (which remains in use today) and provided hardware for the operation.
-* Mr. Haiming Tang, administrator of the [Chinese Network for Astronomy Popularization](http://www.astron.ac.cn). _7Timer!_ was hosted on CNAP from 2011 to 2018.
+* Johnson Lau, who wrote an automatic data handling pipeline for _7Timer!_ (which remains in use today) and provided hardware for the operation.
+* Haiming Tang, administrator of the [Chinese Network for Astronomy Popularization](http://www.astron.ac.cn). _7Timer!_ was hosted on CNAP from 2011 to 2018.
 * Zuqiang Li, littlePig and Max helped me into code development in the early days of _7Timer!_. Liaoshan Shi helped tested every major upgrade.
 * Many people, some anonymous, support this work in various ways.
 
@@ -347,4 +347,4 @@ Icons are designed by Weather Sniffer and Iconbest.
 
 # About the author
 
-[Quanzhi Ye](https://www.astro.umd.edu/~qye/) was a high schooler and was completely new to programming when he started to develop _7Timer!_ (that was in 2005). As a passionate stargazer, he wanted _7Timer!_ because he was frequently frustrated by the bad weather when he went out for stargazing in his hometown of Guangzhou, China, a tropical city known for its rainfall and variable weather. Now he is a professional astronomer at the University of Maryland, USA. He still goes out for stargazing once in a while, and with the generous help from many, trying to keep _7Timer!_ running as long as he can.
+[Quanzhi Ye](https://www.astro.umd.edu/~qye/) was a high schooler and was a newbie in programming when he started to develop _7Timer!_ in 2005. As a passionate stargazer, he wanted _7Timer!_ because he was frequently frustrated by the bad weather when he went out for stargazing near his hometown of Guangzhou, China, a tropical city known for its rainfall and variable weather. Now he is a professional astronomer working at the University of Maryland, USA. He still goes out for stargazing once in a while, and with the generous help from many, trying to keep _7Timer!_ running as long as he can.
