@@ -149,12 +149,12 @@ wind10m_speed | 10m Wind Speed | | 1 | Below 0.3m/s (calm)
  | | | | 7 | 24.5-32.6m/s (storm)
  | | | | 8 | Over 32.6m/s (hurricane)
 weather | Weather Type | ![](https://www.7timer.info/img/misc/about_two_clear.png) | clear | Total cloud cover less than 20%
- | | ![](https://www.7timer.info/img/misc/about_two_pcloudy.png) | pcloudy | Total cloud cover between 20%-80%
- | | ![](https://www.7timer.info/img/misc/about_two_cloudy.png) | cloudy | Total cloud cover over 80%
- | | ![](https://www.7timer.info/img/misc/about_two_rain.png) | rain | Rain
- | | ![](https://www.7timer.info/img/misc/about_two_snow.png) | snow | Snow
- | | ![](https://www.7timer.info/img/misc/about_two_ts.png) | ts | Thunderstorm
- | | ![](https://www.7timer.info/img/misc/about_two_tsrain.png) | tsrain | Thunderstorm with rain
+ |  | | ![](https://www.7timer.info/img/misc/about_two_pcloudy.png) | pcloudy | Total cloud cover between 20%-80%
+ |  | | ![](https://www.7timer.info/img/misc/about_two_cloudy.png) | cloudy | Total cloud cover over 80%
+ |  | | ![](https://www.7timer.info/img/misc/about_two_rain.png) | rain | Rain
+ |  | | ![](https://www.7timer.info/img/misc/about_two_snow.png) | snow | Snow
+ |  | | ![](https://www.7timer.info/img/misc/about_two_ts.png) | ts | Thunderstorm
+ |  | | ![](https://www.7timer.info/img/misc/about_two_tsrain.png) | tsrain | Thunderstorm with rain
 
 #### ASTRO
 
@@ -183,6 +183,22 @@ cloudcover | Cloud Cover | 1 | 0%-6%
  |  |  | 7 | 69%-81%
  |  |  | 8 | 81%-94%
  |  |  | 9 | 94%-100%
+seeing | Seeing | 1 | <0.5"
+ |  |  | 2 | 0.5"-0.75"
+ |  |  | 3 | 0.75"-1"
+ |  |  | 4 | 1"-1.25"
+ |  |  | 5 | 1.25"-1.5"
+ |  |  | 6 | 1.5"-2"
+ |  |  | 7 | 2"-2.5"
+ |  |  | 8 | >2.5"
+transparency | Transparency | 1 | <0.3
+ |  |  | 2 | 0.3-0.4
+ |  |  | 3 | 0.4-0.5
+ |  |  | 4 | 0.5-0.6
+ |  |  | 5 | 0.6-0.7
+ |  |  | 6 | 0.7-0.85
+ |  |  | 7 | 0.85-1
+ |  |  | 8 | >1
 lifted_index | Lifted Index | -10 | Below -7
  |  |  | -6 | -7 to -5
  |  |  | -4 | -5 to -3
@@ -228,201 +244,107 @@ About the "Altitude Correction" function: You may consider to set this function 
 
 #### METEO
 
- Parameter | Value (-9999 = undefined) | Definition
- --------- | ----- | ----------
-Cloud Cover (total, high, mid, low) 	1 	0%-6%
-2 	6%-19%
-3 	19%-31%
-4 	31%-44%
-5 	44%-56%
-6 	56%-69%
-7 	69%-81%
-8 	81%-94%
-9 	94%-100%
-Lifted Index 	-10 	Below -7
--6 	-7 to -5
--4 	-5 to -3
--1 	-3 to 0
-2 	0 to 4
-6 	4 to 8
-10 	8 to 11
-15 	Over 11
-2m Temperature 	-76 to 60 	-76C to +60C
-Seeing 	1 	<0.5"
-2 	0.5"-0.75"
-3 	0.75"-1"
-4 	1"-1.25"
-5 	1.25"-1.5"
-6 	1.5"-2"
-7 	2"-2.5"
-8 	>2.5"
-Transparency 	1 	<0.3
-2 	0.3-0.4
-3 	0.4-0.5
-4 	0.5-0.6
-5 	0.6-0.7
-6 	0.7-0.85
-7 	0.85-1
-8 	>1
-Relative Humidity (2m and profile) 	-4 	0%-5%
--3 	5%-10%
--2 	10%-15%
--1 	15%-20%
-0 	20%-25%
-1 	25%-30%
-2 	30%-35%
-3 	35%-40%
-4 	40%-45%
-5 	45%-50%
-6 	50%-55%
-7 	55%-60%
-8 	60%-65%
-9 	65%-70%
-10 	70%-75%
-11 	75%-80%
-12 	80%-85%
-13 	85%-90%
-14 	90%-95%
-15 	95%-99%
-16 	100%
-Wind Speed (10m and profile) 	1 	Below 0.3m/s (calm)
-2 	0.3-3.4m/s (light)
-3 	3.4-8.0m/s (moderate)
-4 	8.0-10.8m/s (fresh)
-5 	10.8-17.2m/s (strong)
-6 	17.2-24.5m/s (gale)
-7 	24.5-32.6m/s (storm)
-8 	32.6-36.7m/s (hurricane)
-9 	36.7-41.4m/s (hurricane+)
-10 	41.4-46.2m/s (hurricane+)
-11 	46.2-50.9m/s (hurricane+)
-12 	50.9-55.9m/s (hurricane+)
-13 	Over 55.9m/s (hurricane+)
-Wind direction 	0-360 	0-360 degree (with 0 to be north) spacing in 5-degree.
-MSL Pressure 	924-1060 	924hPa to 1060hPa.
-Precipitation Type 	snow, rain, frzr (freezing rain), icep (ice pellets), none
-Precipitation Amount 	0 	None
-1 	0-0.25mm/hr
-2 	0.25-1mm/hr
-3 	1-4mm/hr
-4 	4-10mm/hr
-5 	10-16mm/hr
-6 	16-30mm/hr
-7 	30-50mm/hr
-8 	50-75mm/hr
-9 	75+mm/hr
-Snow Depth 	0 	None
-1 	0-1cm
-2 	1-5cm
-3 	5-10cm
-4 	10-25cm
-5 	25-50cm
-6 	50-100cm
-7 	100-150cm
-8 	150-250cm
-9 	250+cm
-Undefined 	-9999 	Undefined
-3. Weather Chart
+ Parameter | Definition | Value (-9999 = undefined) | Meaning
+ --------- | ---------- | ----- | ----------
+cloudcover, highcloud, midcloud, lowcloud | Cloud Cover (total, high, mid, low) | 1 | 0%-6%
+ |  |  | 2 | 6%-19%
+ |  |  | 3 | 19%-31%
+ |  |  | 4 | 31%-44%
+ |  |  | 5 | 44%-56%
+ |  |  | 6 | 56%-69%
+ |  |  | 7 | 69%-81%
+ |  |  | 8 | 81%-94%
+ |  |  | 9 | 94%-100%
+rh2m, rh_profile | Relative Humidity at 2m and different geopotential layers | -4 | 0%-5%
+ |  |  | -3 | 5%-10%
+ |  |  | -2 | 10%-15%
+ |  |  | -1 | 15%-20%
+ |  |  | 0 | 20%-25%
+ |  |  | 1 | 25%-30%
+ |  |  | 2 | 30%-35%
+ |  |  | 3 | 35%-40%
+ |  |  | 4 | 40%-45%
+ |  |  | 5 | 45%-50%
+ |  |  | 6 | 50%-55%
+ |  |  | 7 | 55%-60%
+ |  |  | 8 | 60%-65%
+ |  |  | 9 | 65%-70%
+ |  |  | 10 | 70%-75%
+ |  |  | 11 | 75%-80%
+ |  |  | 12 | 80%-85%
+ |  |  | 13 | 85%-90%
+ |  |  | 14 | 90%-95%
+ |  |  | 15 | 95%-99%
+ |  |  | 16 | 100%
+wind10m_direction, wind_direction_profile | Wind direction at 10m and different geopotential layers | | Wind direction in degrees
+wind10m_speed, wind_speed_profile | Wind Speed (10m and profile) | 1 | Below 0.3m/s (calm)
+ |  |  | 2 | 0.3-3.4m/s (light)
+ |  |  | 3 | 3.4-8.0m/s (moderate)
+ |  |  | 4 | 8.0-10.8m/s (fresh)
+ |  |  | 5 | 10.8-17.2m/s (strong)
+ |  |  | 6 | 17.2-24.5m/s (gale)
+ |  |  | 7 | 24.5-32.6m/s (storm)
+ |  |  | 8 | 32.6-36.7m/s (hurricane)
+ |  |  | 9 | 36.7-41.4m/s (hurricane+)
+ |  |  | 10 | 41.4-46.2m/s (hurricane+)
+ |  |  | 11 | 46.2-50.9m/s (hurricane+)
+ |  |  | 12 | 50.9-55.9m/s (hurricane+)
+ |  |  | 13 | Over 55.9m/s (hurricane+)
+lifted_index | Lifted Index | -10 | Below -7
+ |  |  | -6 | -7 to -5
+ |  |  | -4 | -5 to -3
+ |  |  | -1 | -3 to 0
+ |  |  | 2 | 0 to 4
+ |  |  | 6 | 4 to 8
+ |  |  | 10 | 8 to 11
+ |  |  | 15 | Over 11
+temp2m | 2m Temperature | - | 2m temperature in Celsius
+msl_pressure | MSL Pressure |  | MSL Pressure in hPa 
+prec_type | Precipitation Type | snow | Snow
+ |  |  | rain | Rain
+ |  |  | frzr | Freezing rain
+ |  |  | icep | Ice pellets
+ |  |  | none | None
+prec_amount | Precipitation Amount | 0 | None
+ |  |  | 1 | 0-0.25mm/hr
+ |  |  | 2 | 0.25-1mm/hr
+ |  |  | 3 | 1-4mm/hr
+ |  |  | 4 | 4-10mm/hr
+ |  |  | 5 | 10-16mm/hr
+ |  |  | 6 | 16-30mm/hr
+ |  |  | 7 | 30-50mm/hr
+ |  |  | 8 | 50-75mm/hr
+ |  |  | 9 | 75+mm/hr
+snow_depth | Snow Depth | 0 | None
+ |  |  | 1 | 0-1cm
+ |  |  | 2 | 1-5cm
+ |  |  | 3 | 5-10cm
+ |  |  | 4 | 10-25cm
+ |  |  | 5 | 25-50cm
+ |  |  | 6 | 50-100cm
+ |  |  | 7 | 100-150cm
+ |  |  | 8 | 150-250cm
+ |  |  | 9 | 250+cm
 
-The weather charts are plotted from the NOAA/NCEP forecast binaries and are mainly intended for astronomical or meteorological purpose. Most elements are plotted as-is, while independent legends are needed for wind (streamline) and precipitation charts. These legends are given below.
+# Usage
 
-Legend of Wind Speed
+This service is provided as-is. Feel free to use it as you like. There is no need to ask me for permission if you want to put the forecast graph on your website or use the data for your software (free or paid). I will certainly appreciate a note if you like it, or any suggestions or comments. Note that development has long ceased because I have lost the luxury of being relatively free, but I try to keep it running as long and stable as I can.
 
-Calm
-	
+# Acknowledgement
 
-Light
-	
+Without the help of these generous people, _7Timer!_ would not be possible:
 
-Moderate
-	
+* [Dr. Chenzhou Cui](http://www.lamost.org/~cb/), administrator of the [Cosmostation service](http://cosmostation.lamost.org) of the National Astronomical Observatories of China. _7Timer!_ was hosted on a Cosmostation server from 2005 to 2010.
+* [Dimitrios Kechagias](https://astro.ecuadors.net/), the author of [Xasteria](https://astro.ecuadors.net/xasteria/). _7Timer!_ has been hosted on servers he provided since 2018. Please support his work if you can -- Xasteria is a great app!
+* Dr. Johnson Lau, who wrote an automatic data handling pipeline for _7Timer!_ (which remains in use today) and provided hardware for the operation.
+* Mr. Haiming Tang, administrator of the [Chinese Network for Astronomy Popularization](http://www.astron.ac.cn). _7Timer!_ was hosted on CNAP from 2011 to 2018.
+* Zuqiang Li, littlePig and Max helped me into code development in the early days of _7Timer!_. Liaoshan Shi helped tested every major upgrade.
+* Many people, some anonymous, support this work in various ways.
 
-Fresh
-	
-
-Strong
-	
-
-Gale
-	
-
-Storm
-	
-
-Hurricane
-
-Legend of Precipitation Type
-
-Snow
-	
-
-Rain
-	
-
-Freezing rain
-	
-
-Ice pellets
-
-Legend of Precipitation Amount
-
-0mm
-	
-
-<0.25mm/hr
-	
-
-0.25-1mm/hr
-	
-
-1-4mm/hr
-	
-
-4-10mm/hr
-	
-
-10-16mm/hr
-	
-
-16-30mm/hr
-	
-
-30-50mm/hr
-	
-
-50-75mm/hr
-	
-
->75mm/hr
-
-No significant rainfall
-	
-
-Light rain
-	
-
-Moderate rain
-	
-
-Heavy rain
-	
-
-Very heavy rain
-	
-
-Extreme rain or Rainstorm
-4. Frequently Asked Questions
-Q: The title of forecast page is "forecast for unknown site" even the site I click is in a big city. Why is this?
-
-A: The geolocation conversion at the forecast page is handled by Google Geocoding API which sets a daily query limit of 2,500 currently, so "unknown site" will be shown if the limit is exceed that day. I may consider writing a build-in geolocation database in future to work around this problem.
-Q: Some question marks are shown in ASTRO forecast when Alt Corr is active.
-
-A: This is normal – you will see question marks on precipitation and instability data in ASTRO product when Alt Corr is enabled. This is because the GFS data only provides the precipitation and lifted index data at ground level. To avoid confusion, data for these two elements will not be plotted when the forecast site is not at surface (i.e. Alt Corr is enabled.)
-5. Acknowledgement and Disclaimer
-
-7Timer! was supported by Dr. Cui Chenzhou on behalf of the National Astronomical Observatories of China in 2005-2010, and is then supported from Dr. Lin Qing and Mr. Tang Haiming of the Chinese Network for Astronomy Popularization, Shanghai Astronomical Observatory, Chinese Academy of Sciences. Big thanks also go to Attilla Danko who inspired me to establish 7Timer!; to Li Zuqiang and Dr. Johnson Lau who had been extensively involved in the development of data reduction scripts; to Shi Liaoshan who help testing every new releases; to littlePig and Max who had given help on starting code works of Google Maps API; as well as to numerous people who have contributed helpful suggestions and encouragements.
-
-The weather data distributed in this site are entirely free – you can use or redistribute them as long as you are not using them for commercial purpose. Program developers are asked to notify me when using the data so I can track the server workload. Just be aware that weather forecasting is as challenging as in the stock market – so using these data is at your own risk.
-
+THANK YOU all!
 
 Icons are designed by Weather Sniffer and Iconbest.
+
+# About the author
+
+[Quanzhi Ye](https://www.astro.umd.edu/~qye/) was a high schooler and was completely new to programming when he started to develop _7Timer!_ (that was in 2005). As a passionate stargazer, he wanted _7Timer!_ because he was frequently frustrated by the bad weather when he went out for stargazing in his hometown of Guangzhou, China, a tropical city known for its rainfall and variable weather. Now he is a professional astronomer at the University of Maryland, USA. He still goes out for stargazing once in a while, and with the generous help from many, trying to keep _7Timer!_ running as long as he can.
