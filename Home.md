@@ -66,7 +66,7 @@ cloudcover | Cloud Cover | | 1 | 0%-6%
  | | | | 7 | 69%-81%
  | | | | 8 | 81%-94%
  | | | | 9 | 94%-100%
-lifted_indx | Lifted Index | | -10 | Below -7
+lifted_index | Lifted Index | | -10 | Below -7
  | | | | -6 | -7 to -5
  | | | | -4 | -5 to -3
  | | | | -1 | -3 to 0
@@ -101,23 +101,21 @@ wind10m_speed | 10m Wind Speed | | 1 | Below 0.3m/s (calm)
  | | | | 7 | 24.5-32.6m/s (storm)
  | | | | 8 | Over 32.6m/s (hurricane)
 weather | Weather Type | ![](https://www.7timer.info/img/misc/about_civil_clear.png) | clearday, clearnight | Total cloud cover less than 20%
- | | ![](https://www.7timer.info/img/misc/about_civil_pcloudy.png) | pcloudyday, pcloudynight | Total cloud cover between 20%-60%
- | | ![](https://www.7timer.info/img/misc/about_civil_mcloudy.png) | mcloudyday, mcloudynight | Total cloud cover between 60%-80%
- | | ![](https://www.7timer.info/img/misc/about_civil_cloudy.png) | cloudyday, cloudynight | Total cloud cover over over 80%
- | | ![](https://www.7timer.info/img/misc/about_civil_fog.png) | humidday, humidnight | Relative humidity over 90% with total cloud cover less than 60%
- | | ![](https://www.7timer.info/img/misc/about_civil_lightrain.png) | lightrainday, lightrainnight | Precipitation rate less than 4mm/hr with total cloud cover more than 80%
- | | ![](https://www.7timer.info/img/misc/about_civil_oshower.png) | oshowerday, oshowernight | Precipitation rate less than 4mm/hr with total cloud cover between 60%-80%
- | | ![](https://www.7timer.info/img/misc/about_civil_ishower.png) | ishowerday, ishowernight | Precipitation rate less than 4mm/hr with total cloud cover less than 60%
- | | ![](https://www.7timer.info/img/misc/about_civil_lightsnow.png) | lightsnowday, lightsnownight | Precipitation rate less than 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_rain.png) | rainday, rainnight | Precipitation rate over 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_snow.png) | snowday, snownight | Precipitation rate over 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_rainsnow.png) | rainsnowday, rainsnownight | Precipitation type to be ice pellets or freezing rain
- | | ![](https://www.7timer.info/img/misc/about_civil_tstorm.png) | tsday, tsnight | Lifted Index less than -5 with precipitation rate below 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_tsrain.png) | tsrainday, tsrainnight | Lifted Index less than -5 with precipitation rate over 4mm/hr
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_pcloudy.png) | pcloudyday, pcloudynight | Total cloud cover between 20%-60%
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_mcloudy.png) | mcloudyday, mcloudynight | Total cloud cover between 60%-80%
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_cloudy.png) | cloudyday, cloudynight | Total cloud cover over over 80%
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_fog.png) | humidday, humidnight | Relative humidity over 90% with total cloud cover less than 60%
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_lightrain.png) | lightrainday, lightrainnight | Precipitation rate less than 4mm/hr with total cloud cover more than 80%
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_oshower.png) | oshowerday, oshowernight | Precipitation rate less than 4mm/hr with total cloud cover between 60%-80%
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_ishower.png) | ishowerday, ishowernight | Precipitation rate less than 4mm/hr with total cloud cover less than 60%
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_lightsnow.png) | lightsnowday, lightsnownight | Precipitation rate less than 4mm/hr
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_rain.png) | rainday, rainnight | Precipitation rate over 4mm/hr
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_snow.png) | snowday, snownight | Precipitation rate over 4mm/hr
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_rainsnow.png) | rainsnowday, rainsnownight | Precipitation type to be ice pellets or freezing rain
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_tstorm.png) | tsday, tsnight | Lifted Index less than -5 with precipitation rate below 4mm/hr
+ |  | | ![](https://www.7timer.info/img/misc/about_civil_tsrain.png) | tsrainday, tsrainnight | Lifted Index less than -5 with precipitation rate over 4mm/hr
 
 #### Two-Week-Overview
-
-#### CIVIL and CIVIL Light
 
  Parameter | Definition | Icon | API output (-9999 = invalid) | Meaning
  --------- | ---------- | ---- | ---------- | -------
@@ -130,7 +128,7 @@ cloudcover | Cloud Cover | | 1 | 0%-6%
  | | | | 7 | 69%-81%
  | | | | 8 | 81%-94%
  | | | | 9 | 94%-100%
-lifted_indx | Lifted Index | | -10 | Below -7
+lifted_index | Lifted Index | | -10 | Below -7
  | | | | -6 | -7 to -5
  | | | | -4 | -5 to -3
  | | | | -1 | -3 to 0
@@ -138,22 +136,8 @@ lifted_indx | Lifted Index | | -10 | Below -7
  | | | | 6 | 4 to 8
  | | | | 10 | 8 to 11
  | | | | 15 | Over 11
-prec_type | Precipitation Type | | snow | Snow
- | | | | rain | Rain
- | | | | frzr | Freezing rain
- | | | | icep | Ice pellets
- | | | | none | None
-prec_amount | Precipitation Rate | | 0 | None
- | | | | 1 | 0-0.25mm/hr
- | | | | 2 | 0.25-1mm/hr
- | | | | 3 | 1-4mm/hr
- | | | | 4 | 4-10mm/hr
- | | | | 5 | 10-16mm/hr
- | | | | 6 | 16-30mm/hr
- | | | | 7 | 30-50mm/hr
- | | | | 8 | 50-75mm/hr
- | | | | 9 | Over 75mm/hr
-temp2m | 2m Temperature | | [int] | 2m temperature in Censius
+temp2m_max | 2m Max Temperature | | [int] | 2m max temperature in Censius
+temp2m_min | 2m Min Temperature | | [int] | 2m min temperature in Censius
 rh2m | 2m Relative Humidity | | [int]% | 2m Relative Humidity
 wind10m_direction | 10m Wind Direction | | N, NE, E, SE, S, SW, W, NW | Classical compass winds
 wind10m_speed | 10m Wind Speed | | 1 | Below 0.3m/s (calm)
@@ -164,20 +148,13 @@ wind10m_speed | 10m Wind Speed | | 1 | Below 0.3m/s (calm)
  | | | | 6 | 17.2-24.5m/s (gale)
  | | | | 7 | 24.5-32.6m/s (storm)
  | | | | 8 | Over 32.6m/s (hurricane)
-weather | Weather Type | ![](https://www.7timer.info/img/misc/about_civil_clear.png) | clearday, clearnight | Total cloud cover less than 20%
- | | ![](https://www.7timer.info/img/misc/about_civil_pcloudy.png) | pcloudyday, pcloudynight | Total cloud cover between 20%-60%
- | | ![](https://www.7timer.info/img/misc/about_civil_mcloudy.png) | mcloudyday, mcloudynight | Total cloud cover between 60%-80%
- | | ![](https://www.7timer.info/img/misc/about_civil_cloudy.png) | cloudyday, cloudynight | Total cloud cover over over 80%
- | | ![](https://www.7timer.info/img/misc/about_civil_fog.png) | humidday, humidnight | Relative humidity over 90% with total cloud cover less than 60%
- | | ![](https://www.7timer.info/img/misc/about_civil_lightrain.png) | lightrainday, lightrainnight | Precipitation rate less than 4mm/hr with total cloud cover more than 80%
- | | ![](https://www.7timer.info/img/misc/about_civil_oshower.png) | oshowerday, oshowernight | Precipitation rate less than 4mm/hr with total cloud cover between 60%-80%
- | | ![](https://www.7timer.info/img/misc/about_civil_ishower.png) | ishowerday, ishowernight | Precipitation rate less than 4mm/hr with total cloud cover less than 60%
- | | ![](https://www.7timer.info/img/misc/about_civil_lightsnow.png) | lightsnowday, lightsnownight | Precipitation rate less than 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_rain.png) | rainday, rainnight | Precipitation rate over 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_snow.png) | snowday, snownight | Precipitation rate over 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_rainsnow.png) | rainsnowday, rainsnownight | Precipitation type to be ice pellets or freezing rain
- | | ![](https://www.7timer.info/img/misc/about_civil_tstorm.png) | tsday, tsnight | Lifted Index less than -5 with precipitation rate below 4mm/hr
- | | ![](https://www.7timer.info/img/misc/about_civil_tsrain.png) | tsrainday, tsrainnight | Lifted Index less than -5 with precipitation rate over 4mm/hr
+weather | Weather Type | ![](https://www.7timer.info/img/misc/about_two_clear.png) | clear | Total cloud cover less than 20%
+ | | ![](https://www.7timer.info/img/misc/about_two_pcloudy.png) | pcloudy | Total cloud cover between 20%-80%
+ | | ![](https://www.7timer.info/img/misc/about_two_cloudy.png) | cloudy | Total cloud cover over 80%
+ | | ![](https://www.7timer.info/img/misc/about_two_rain.png) | rain | Rain
+ | | ![](https://www.7timer.info/img/misc/about_two_snow.png) | snow | Snow
+ | | ![](https://www.7timer.info/img/misc/about_two_ts.png) | ts | Thunderstorm
+ | | ![](https://www.7timer.info/img/misc/about_two_tsrain.png) | tsrain | Thunderstorm with rain
 
 #### ASTRO
 
@@ -198,53 +175,53 @@ For machine-readable API:
  Parameter | Definition | Value (-9999 = undefined) | Meaning
  --------- | ---------- | ----- | ----------
 cloudcover | Cloud Cover | 1 | 0%-6%
- |  | 2 | 6%-19%
- |  | 3 | 19%-31%
- |  | 4 | 31%-44%
- |  | 5 | 44%-56%
- |  | 6 | 56%-69%
- |  | 7 | 69%-81%
- |  | 8 | 81%-94%
- |  | 9 | 94%-100%
+ |  |  | 2 | 6%-19%
+ |  |  | 3 | 19%-31%
+ |  |  | 4 | 31%-44%
+ |  |  | 5 | 44%-56%
+ |  |  | 6 | 56%-69%
+ |  |  | 7 | 69%-81%
+ |  |  | 8 | 81%-94%
+ |  |  | 9 | 94%-100%
 lifted_index | Lifted Index | -10 | Below -7
- |  | -6 | -7 to -5
- |  | -4 | -5 to -3
- |  | -1 | -3 to 0
- |  | 2 | 0 to 4
- |  | 6 | 4 to 8
- |  | 10 | 8 to 11
- |  | 15 | Over 11
+ |  |  | -6 | -7 to -5
+ |  |  | -4 | -5 to -3
+ |  |  | -1 | -3 to 0
+ |  |  | 2 | 0 to 4
+ |  |  | 6 | 4 to 8
+ |  |  | 10 | 8 to 11
+ |  |  | 15 | Over 11
 temp2m | 2m Temperature | - | 2m temperature in Celsius
 rh2m | 2m Relative Humidity | -4 | 0%-5%
- |  | -3 | 5%-10%
- |  | -2 | 10%-15%
- |  | -1 | 15%-20%
- |  | 0 | 20%-25%
- |  | 1 | 25%-30%
- |  | 2 | 30%-35%
- |  | 3 | 35%-40%
- |  | 4 | 40%-45%
- |  | 5 | 45%-50%
- |  | 6 | 50%-55%
- |  | 7 | 55%-60%
- |  | 8 | 60%-65%
- |  | 9 | 65%-70%
- |  | 10 | 70%-75%
- |  | 11 | 75%-80%
- |  | 12 | 80%-85%
- |  | 13 | 85%-90%
- |  | 14 | 90%-95%
- |  | 15 | 95%-99%
- |  | 16 | 100%
+ |  |  | -3 | 5%-10%
+ |  |  | -2 | 10%-15%
+ |  |  | -1 | 15%-20%
+ |  |  | 0 | 20%-25%
+ |  |  | 1 | 25%-30%
+ |  |  | 2 | 30%-35%
+ |  |  | 3 | 35%-40%
+ |  |  | 4 | 40%-45%
+ |  |  | 5 | 45%-50%
+ |  |  | 6 | 50%-55%
+ |  |  | 7 | 55%-60%
+ |  |  | 8 | 60%-65%
+ |  |  | 9 | 65%-70%
+ |  |  | 10 | 70%-75%
+ |  |  | 11 | 75%-80%
+ |  |  | 12 | 80%-85%
+ |  |  | 13 | 85%-90%
+ |  |  | 14 | 90%-95%
+ |  |  | 15 | 95%-99%
+ |  |  | 16 | 100%
 wind10m_direction | 10m Wind Direction | | N, NE, E, SE, S, SW, W, NW | Classical compass winds
 wind10m_speed | 10m Wind Speed | 1 | Below 0.3m/s (calm)
- |  | 2 | 0.3-3.4m/s (light)
- |  | 3 | 3.4-8.0m/s (moderate)
- |  | 4 | 8.0-10.8m/s (fresh)
- |  | 5 | 10.8-17.2m/s (strong)
- |  | 6 | 17.2-24.5m/s (gale)
- |  | 7 | 24.5-32.6m/s (storm)
- |  | 8 | Over 32.6m/s (hurricane)
+ |  |  | 2 | 0.3-3.4m/s (light)
+ |  |  | 3 | 3.4-8.0m/s (moderate)
+ |  |  | 4 | 8.0-10.8m/s (fresh)
+ |  |  | 5 | 10.8-17.2m/s (strong)
+ |  |  | 6 | 17.2-24.5m/s (gale)
+ |  |  | 7 | 24.5-32.6m/s (storm)
+ |  |  | 8 | Over 32.6m/s (hurricane)
 prec_type | Precipitation Type | snow, rain, none |
 
 About the "Altitude Correction" function: You may consider to set this function if the location of interest is much (over 1000 meters) higher than its surrounding area. _7Timer!_ will give the forecast at 2km or 7km above the surface of the grid. The Altitude Correction can be set to 2km or 7km.
